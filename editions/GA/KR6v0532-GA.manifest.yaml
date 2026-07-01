@@ -1,0 +1,778 @@
+canonical_identifier: bkk:krp/KR6v0532/GA/v1
+canonical_location: https://kanripo.org/bkk/KR6v0532/GA/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 鶴林寺志（京口三山全志）
+  identifiers:
+    krp: KR6v0532
+    cbeta: GA043n0045
+    cbeta_old_id: GA043n0045
+    authorityid: CA0008674
+    json_key: GA0045
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/GA/GA043/GA043n0045.xml
+    old_id: GA043n0045
+  edition:
+    short: GA
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0532_000-GA.yaml, hash: 'sha256:0f606e1b6209353c22026351b5ecc1b932927056ca2b714f8520f5e17f8399e7'}
+  - {seq: 1, filename: KR6v0532_001-GA.yaml, hash: 'sha256:4fb934d28ee59468b078d5c6f0411884687dc4c0bb3afb71addc08372413b686'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0532_000-GA.markers.yaml, hash: 'sha256:6df74dd31e207c67474736d2121005a4e8f36f04b7536ffe39465ee4f31d2782'}
+  - {seq: 1, role: markers, filename: assets/KR6v0532_001-GA.markers.yaml, hash: 'sha256:6a3653f063b46a4ed4f197ab73f9ffeaa51f7232a6310b18a0b676e6b0ab092d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0532_GA_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 版本說明
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-juan-start
+    span:
+    - body
+    - 0
+    - 6476
+  label: 鶴林寺志卷之十二
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-2
+    span:
+    - body
+    - 256
+    - 256
+  label: 古蹟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-3
+    span:
+    - body
+    - 258
+    - 258
+  label: 黃鶴山
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-4
+    span:
+    - body
+    - 375
+    - 375
+  label: 戴公山
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-5
+    span:
+    - body
+    - 418
+    - 418
+  label: 磨笄山
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-6
+    span:
+    - body
+    - 434
+    - 434
+  label: 胡蜂嶺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-7
+    span:
+    - body
+    - 449
+    - 449
+  label: 放生池
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-8
+    span:
+    - body
+    - 498
+    - 498
+  label: 古竹院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-9
+    span:
+    - body
+    - 537
+    - 537
+  label: 愛蓮池
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-10
+    span:
+    - body
+    - 552
+    - 552
+  label: 龍目湖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-11
+    span:
+    - body
+    - 575
+    - 575
+  label: 昇仙橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-12
+    span:
+    - body
+    - 593
+    - 593
+  label: 濂溪祠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-13
+    span:
+    - body
+    - 607
+    - 607
+  label: 古竹院祠亭
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-14
+    span:
+    - body
+    - 619
+    - 619
+  label: 米元章護伽藍神祠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-15
+    span:
+    - body
+    - 629
+    - 629
+  label: 殿後祖堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-16
+    span:
+    - body
+    - 642
+    - 642
+  label: 宋武帝賜田山碑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-17
+    span:
+    - body
+    - 653
+    - 653
+  label: 宋高宗御書七佛偈并像碑七座
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-18
+    span:
+    - body
+    - 671
+    - 671
+  label: 金剛經碑一座
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-19
+    span:
+    - body
+    - 683
+    - 683
+  label: 心經塔一座、太湖石香爐一座
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-20
+    span:
+    - body
+    - 699
+    - 699
+  label: 寄奴泉
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-21
+    span:
+    - body
+    - 714
+    - 714
+  label: 鴻鶴橋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-22
+    span:
+    - body
+    - 719
+    - 719
+  label: 杜鵑花院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-23
+    span:
+    - body
+    - 725
+    - 725
+  label: 天雨寶華堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-24
+    span:
+    - body
+    - 745
+    - 745
+  label: 輪藏殿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-25
+    span:
+    - body
+    - 773
+    - 773
+  label: 周濂溪先生書堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-26
+    span:
+    - body
+    - 782
+    - 782
+  label: 田土
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-27
+    span:
+    - body
+    - 864
+    - 864
+  label: 五言詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-28
+    span:
+    - body
+    - 870
+    - 870
+  label: 奉陪韋潤州遊鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-29
+    span:
+    - body
+    - 923
+    - 923
+  label: 鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-30
+    span:
+    - body
+    - 969
+    - 969
+  label: 題鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-31
+    span:
+    - body
+    - 1036
+    - 1036
+  label: 寄江南鶴林寺石氷上人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-32
+    span:
+    - body
+    - 1156
+    - 1156
+  label: 鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-33
+    span:
+    - body
+    - 1202
+    - 1202
+  label: 鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-34
+    span:
+    - body
+    - 1334
+    - 1334
+  label: 鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-35
+    span:
+    - body
+    - 1379
+    - 1379
+  label: 鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-36
+    span:
+    - body
+    - 1449
+    - 1449
+  label: 鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-37
+    span:
+    - body
+    - 1494
+    - 1494
+  label: 重游鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-38
+    span:
+    - body
+    - 1585
+    - 1585
+  label: 送履中歸鶴林
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-39
+    span:
+    - body
+    - 1636
+    - 1636
+  label: 遊鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-40
+    span:
+    - body
+    - 1685
+    - 1685
+  label: 鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-41
+    span:
+    - body
+    - 1732
+    - 1732
+  label: 集鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-42
+    span:
+    - body
+    - 1786
+    - 1786
+  label: 七言詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-43
+    span:
+    - body
+    - 1792
+    - 1792
+  label: 中秋翫月
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-44
+    span:
+    - body
+    - 1854
+    - 1854
+  label: 同柳子玉游鶴林招隱醉歸呈景純
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-45
+    span:
+    - body
+    - 1926
+    - 1926
+  label: 景純見和次韻贈之
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-46
+    span:
+    - body
+    - 2046
+    - 2046
+  label: 子玉家宴，用前韻見寄，復答之
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-47
+    span:
+    - body
+    - 2114
+    - 2114
+  label: 景純復以二篇言唱酬之意，仍次其韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-48
+    span:
+    - body
+    - 2241
+    - 2241
+  label: 禱雨有應
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-49
+    span:
+    - body
+    - 2362
+    - 2362
+  label: 訪住山石隱翁
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-50
+    span:
+    - body
+    - 2426
+    - 2426
+  label: 遊鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-51
+    span:
+    - body
+    - 2489
+    - 2489
+  label: 題鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-52
+    span:
+    - body
+    - 2551
+    - 2551
+  label: 七言絕句
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-53
+    span:
+    - body
+    - 2555
+    - 2555
+  label: 過竹院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-54
+    span:
+    - body
+    - 2589
+    - 2589
+  label: 春晚遊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-55
+    span:
+    - body
+    - 2681
+    - 2681
+  label: 春晚因視賑糶之鶴林，次前韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-56
+    span:
+    - body
+    - 2749
+    - 2749
+  label: 清明日過鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-57
+    span:
+    - body
+    - 2847
+    - 2847
+  label: 鶴林寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-58
+    span:
+    - body
+    - 2908
+    - 2908
+  label: 次前韻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-59
+    span:
+    - body
+    - 2970
+    - 2970
+  label: 遊鶴林寺，與錢翊之譚禪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-60
+    span:
+    - body
+    - 3040
+    - 3040
+  label: 黑漆光菩薩傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-61
+    span:
+    - body
+    - 3549
+    - 3549
+  label: 法語
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-62
+    span:
+    - body
+    - 3551
+    - 3551
+  label: 玄素禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-63
+    span:
+    - body
+    - 3698
+    - 3698
+  label: 中峯禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-64
+    span:
+    - body
+    - 3776
+    - 3776
+  label: 峽山禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-65
+    span:
+    - body
+    - 3806
+    - 3806
+  label: 圓悟禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-66
+    span:
+    - body
+    - 3912
+    - 3912
+  label: 附孫覿語
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-67
+    span:
+    - body
+    - 4056
+    - 4056
+  label: 覿啟族孫書言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-68
+    span:
+    - body
+    - 4114
+    - 4114
+  label: 又
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-69
+    span:
+    - body
+    - 4189
+    - 4189
+  label: 殷天祥傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-70
+    span:
+    - body
+    - 5095
+    - 5095
+  label: 十三松賦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-71
+    span:
+    - body
+    - 5432
+    - 5432
+  label: 十三松銘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-72
+    span:
+    - body
+    - 5564
+    - 5564
+  label: 十三松記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0532_GA_001-mulu-73
+    span:
+    - body
+    - 6059
+    - 6059
+  label: 畫祖師像記
+  type: mulu
+  level: 1
+hash: sha256:076bd7a69f8d7f93e7a88258c8e820d4c9b985ae783d4b1e98912db2d98a5d01
