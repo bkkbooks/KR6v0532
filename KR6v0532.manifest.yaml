@@ -18,11 +18,11 @@ editions:
 - short: GA
 assets:
   parts:
-  - {seq: 0, filename: KR6v0532_000.yaml, hash: 'sha256:7ff66251a9dd7274bd1816e0248fee9b5bc9f1f156a7aeec557df766e3d82f43'}
-  - {seq: 1, filename: KR6v0532_001.yaml, hash: 'sha256:b543112c7ff020a834c02350bf8ea459692748710d319ffd18677b2fc736396a'}
+  - {seq: 0, filename: KR6v0532_000.yaml, hash: 'sha256:0f606e1b6209353c22026351b5ecc1b932927056ca2b714f8520f5e17f8399e7'}
+  - {seq: 1, filename: KR6v0532_001.yaml, hash: 'sha256:4fb934d28ee59468b078d5c6f0411884687dc4c0bb3afb71addc08372413b686'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0532_000.markers.yaml, hash: 'sha256:8adf0f68645c7f4bf8802623cee85c72e7bb31c6aadc6a33c697d0bf3563b474'}
-  - {seq: 1, role: markers, filename: assets/KR6v0532_001.markers.yaml, hash: 'sha256:ff974e3db7011b7efefaa388b4ba03dda8bb352f9d73a5ad0644d0c29cad6137'}
+  - {seq: 0, role: markers, filename: assets/KR6v0532_000.markers.yaml, hash: 'sha256:27e1cfd53d98de1b37bbebf5f86421f00708bde914d13a133fa44d2edddf60ec'}
+  - {seq: 1, role: markers, filename: assets/KR6v0532_001.markers.yaml, hash: 'sha256:de651cb4842d9241700749e6c1953a1eb5060720c05b76a39914d0aa8b05ca48'}
 table_of_contents:
 - ref:
     seq: 0
@@ -774,7 +774,4 @@ table_of_contents:
   label: 畫祖師像記
   type: mulu
   level: 1
-hash: sha256:5b62add346f2b72ed35caf45c37f1f3aafeffd5950ce55e1a97ce19fe2aa8230
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:08c97b9a2e33bd7e07a40cd767a0f7e829cfedc8b39b37ff59f7a89b66daf217
