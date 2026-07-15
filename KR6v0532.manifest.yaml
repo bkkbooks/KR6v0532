@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0532/v1
 canonical_location: https://kanripo.org/bkk/KR6v0532/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 鶴林寺志（京口三山全志）
   source:
@@ -18,11 +18,11 @@ editions:
 - short: GA
 assets:
   parts:
-  - {seq: 0, filename: KR6v0532_000.yaml, hash: 'sha256:0f606e1b6209353c22026351b5ecc1b932927056ca2b714f8520f5e17f8399e7'}
-  - {seq: 1, filename: KR6v0532_001.yaml, hash: 'sha256:4fb934d28ee59468b078d5c6f0411884687dc4c0bb3afb71addc08372413b686'}
+  - {seq: 0, filename: KR6v0532_000.yaml, hash: 'sha256:973e1f904a3f0b2b96a4d3732bdb317a7ca4641a3f10e5349061ea52e3717440'}
+  - {seq: 1, filename: KR6v0532_001.yaml, hash: 'sha256:59ebf354418eca6c80abff8cf2339b1fe882d969a0ceb8ec505acc6c7bba9c11'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0532_000.markers.yaml, hash: 'sha256:27e1cfd53d98de1b37bbebf5f86421f00708bde914d13a133fa44d2edddf60ec'}
-  - {seq: 1, role: markers, filename: assets/KR6v0532_001.markers.yaml, hash: 'sha256:de651cb4842d9241700749e6c1953a1eb5060720c05b76a39914d0aa8b05ca48'}
+  - {seq: 0, role: markers, filename: assets/KR6v0532_000.markers.yaml, hash: 'sha256:254e6455f1b06bd498e4374563707105714008f1fbb881c703329a5ca35ec98e'}
+  - {seq: 1, role: markers, filename: assets/KR6v0532_001.markers.yaml, hash: 'sha256:4073ddd418496cff473f4f04844e9ec0768c0b7afadb74a67fb45cb2c36e66fc'}
 table_of_contents:
 - ref:
     seq: 0
@@ -774,4 +774,7 @@ table_of_contents:
   label: 畫祖師像記
   type: mulu
   level: 1
-hash: sha256:08c97b9a2e33bd7e07a40cd767a0f7e829cfedc8b39b37ff59f7a89b66daf217
+hash: sha256:f087138ad12736b9aca9a29f7f0c9bd7e03d989f1921cb013e57b6937a1285ce
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
