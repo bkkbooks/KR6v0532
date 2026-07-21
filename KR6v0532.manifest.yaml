@@ -18,17 +18,17 @@ editions:
 - short: GA
 assets:
   parts:
-  - {seq: 0, filename: KR6v0532_000.yaml, hash: 'sha256:973e1f904a3f0b2b96a4d3732bdb317a7ca4641a3f10e5349061ea52e3717440'}
+  - {seq: 0, filename: KR6v0532_000.yaml, hash: 'sha256:c37621852594f5a657eb9fa5bff0ad0e28f43cde72522664cd263279720f29dc'}
   - {seq: 1, filename: KR6v0532_001.yaml, hash: 'sha256:59ebf354418eca6c80abff8cf2339b1fe882d969a0ceb8ec505acc6c7bba9c11'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0532_000.markers.yaml, hash: 'sha256:254e6455f1b06bd498e4374563707105714008f1fbb881c703329a5ca35ec98e'}
+  - {seq: 0, role: markers, filename: assets/KR6v0532_000.markers.yaml, hash: 'sha256:544e87e8b41d09dd5a04be7c16b0cd4d5a4241e1ac7ac7ab21ed23b2528fc292'}
   - {seq: 1, role: markers, filename: assets/KR6v0532_001.markers.yaml, hash: 'sha256:4073ddd418496cff473f4f04844e9ec0768c0b7afadb74a67fb45cb2c36e66fc'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0532_GA_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 版本說明
@@ -774,7 +774,7 @@ table_of_contents:
   label: 畫祖師像記
   type: mulu
   level: 1
-hash: sha256:f087138ad12736b9aca9a29f7f0c9bd7e03d989f1921cb013e57b6937a1285ce
+hash: sha256:bccecd155e4ddfde32ce2ba226a10402ce23c833284d6a24fa2ed47b51a6b926
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
